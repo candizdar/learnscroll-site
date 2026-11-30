@@ -134,7 +134,7 @@ Videos are written from your own material rather than general knowledge, which k
 
 LearnScroll is built by Can Dizdar, an independent developer. It launched on the App Store in July 2026. Questions: [support page](https://candizdar.github.io/learnscroll-legal/support.html).
 
-[Get LearnScroll](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing)
 
 Last updated: 21 November 2026 · App version 1.2.11
 
@@ -203,7 +203,7 @@ LearnScroll is one approach: a feed of many short videos plus quizzes and spaced
 
 Feature by feature: [LearnScroll compared with other PDF-to-video study apps](https://learnscroll.app/compare/).
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_pdf_guide)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_pdf_guide)
 
 By Can Dizdar, developer of LearnScroll · Published 9 October 2026 · Last updated 21 November 2026
 
@@ -292,7 +292,7 @@ Fully free options are web tools such as pdftobrainrot.org or ScreenApp's 3 free
 
 Of the video apps above, only the web tools work on Android today. Knowt and Quizlet have Android apps but make flashcards, not videos. LearnScroll has an Android waitlist on its homepage.
 
-[Try LearnScroll](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_compare)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_compare)
 
 By Can Dizdar, developer of LearnScroll · Published 9 October 2026 · Last checked 9 October 2026
 
@@ -352,7 +352,7 @@ PDFs up to 20 MB, PowerPoint (.pptx), Word (.docx), text files, photos of printe
 
 LearnScroll Pro is $4.99 a month or $29.99 a year in the US App Store. No ads.
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_study-app-for-adhd)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_study-app-for-adhd)
 
 By Can Dizdar, developer of LearnScroll · Last updated 21 November 2026
 
@@ -410,7 +410,7 @@ PDFs can be up to 20 MB. Split longer decks into parts.
 
 Videos can be made in 16 languages: English, Turkish, Spanish, German, French, Portuguese, Italian, Dutch, Polish, Romanian, Hungarian, Czech, Swedish, Azerbaijani, Indonesian and Vietnamese.
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_turn-lecture-slides-into-videos)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_turn-lecture-slides-into-videos)
 
 By Can Dizdar, developer of LearnScroll · Last updated 21 November 2026
 
@@ -468,7 +468,7 @@ Yes, as PowerPoint (.pptx) or PDF up to 20 MB, or as photos of printed pages.
 
 LearnScroll Pro is $4.99 a month or $29.99 a year in the US App Store.
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_nursing-school-study-app)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_nursing-school-study-app)
 
 By Can Dizdar, developer of LearnScroll · Last updated 21 November 2026
 
@@ -521,7 +521,7 @@ Only for definitions and rules. Maths problem solving needs worked practice ques
 
 LearnScroll Pro is billed through the App Store in your local currency; in the US it is $4.99 a month or $29.99 a year.
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_gcse-a-level-revision-app)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_gcse-a-level-revision-app)
 
 By Can Dizdar, developer of LearnScroll · Last updated 21 November 2026
 
@@ -615,7 +615,7 @@ The interface is in English and Turkish. The videos can be in any of the 16 lang
 
 Not yet. The caption font only has Latin letters.
 
-[Get LearnScroll on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_study-videos-in-your-language)
+[Download on the App Store](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_study-videos-in-your-language)
 
 By Can Dizdar, developer of LearnScroll · Last updated 21 November 2026
 
@@ -650,7 +650,7 @@ iPhone uygulaması · App Store'da
 
 Ders çalışacaktın, TikTok'ta uyandın. LearnScroll notlarını, slaytlarını ve PDF'lerini durmadan kaydırdığın bir akışa çevirir. Bu sefer kaydırdığın her şey sınavında çıkacak.
 
-[App Store'dan indir](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_tr)
+[App Store'dan İndirin](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_tr)
 
 iPhone ve iPad
 
@@ -715,7 +715,7 @@ Videolar genel bilgiden değil senin materyalinden yazılır, bu yüzden sınavd
 
 Henüz yok. LearnScroll iPhone (iOS 16.4 ve üstü) için App Store'da, iPad'de de çalışır.
 
-[LearnScroll'u indir](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_tr)
+[App Store'dan İndirin](https://apps.apple.com/app/apple-store/id6774384463?pt=128611864&mt=8&ct=landing_tr)
 
 Son güncelleme: 9 Ekim 2026 · Geliştirici: Can Dizdar
 
